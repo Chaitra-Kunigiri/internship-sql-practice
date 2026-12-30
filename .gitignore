@@ -1,0 +1,5 @@
+
+# Temporary files and datasets
+*.db
+superstore.csv
+.ipynb_checkpoints/
