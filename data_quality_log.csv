@@ -1,0 +1,9 @@
+Cleaning Task,Method Used,Description
+Missing Value Identification,isnull().sum(),Identified and quantified missing values in each column.
+Mean Imputation,Mean Imputation,Filled numerical missing values using column mean.
+Median Imputation,Median Imputation,Used median to handle numerical missing values.
+Mode Imputation,Mode Imputation,Filled categorical missing values using mode.
+Forward Fill,Forward Fill,Used previous available observations to fill missing values.
+Outlier Detection,IQR Method,Detected outliers using 1.5 times IQR.
+Outlier Treatment,Capping using IQR boundaries,Capped extreme values within lower and upper boundaries.
+String Standardisation,Whitespace removal and title casing,Standardised categorical text formatting.
